@@ -1,0 +1,191 @@
+/* src/App.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.landing-page {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+    url("https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.landing-content {
+  max-width: 720px;
+  background: rgba(20, 40, 29, 0.85);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.landing-content h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+}
+
+.about-us {
+  margin: 1rem 0 1.5rem;
+  line-height: 1.6;
+}
+
+.about-us h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.get-started-btn,
+.add-btn,
+.checkout-btn,
+.continue-btn,
+.delete-btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1.1rem;
+  font-weight: bold;
+}
+
+.get-started-btn {
+  background-color: #2e7d32;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1b5e20;
+  color: #ffffff;
+  padding: 0.9rem 1.5rem;
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 0.45rem 0.85rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.catalog-page,
+.cart-page {
+  padding: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.category-section {
+  margin-bottom: 2rem;
+}
+
+.category-section h2 {
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 0.35rem;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.plant-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+}
+
+.plant-card img,
+.cart-thumb {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-thumb {
+  width: 80px;
+  height: 80px;
+}
+
+.plant-price {
+  font-weight: bold;
+  color: #1b5e20;
+  margin: 0.4rem 0;
+}
+
+.add-btn {
+  background-color: #2e7d32;
+  color: #ffffff;
+  margin-top: 0.6rem;
+}
+
+.add-btn:disabled {
+  background-color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0.9rem 0;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qty-controls button {
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #c62828;
+  color: #ffffff;
+}
+
+.cart-summary {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.continue-btn {
+  background-color: #455a64;
+  color: #ffffff;
+}
+
+.checkout-btn {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
